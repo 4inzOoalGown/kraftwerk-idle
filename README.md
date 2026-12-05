@@ -63,7 +63,7 @@ python3 -m http.server
 
 ## Herkunft
 
-Ausgekoppelt aus der [Elektro-Toolbox / Lernbox](https://github.com/giudicea/Lernbox),
+Ausgekoppelt aus der [Elektro-Toolbox / Lernbox](https://github.com/4inzOoalGown/Lernbox),
 wo das Game ursprünglich als Zusatz-Tool entstanden ist.
 
 ## Lizenz
